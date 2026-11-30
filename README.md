@@ -3,6 +3,8 @@
 # 🛡️ RAG Against the Machine
 
 > **Will you answer my questions?**
+>
+> **Nota final: 111/100**
 
 **RAG Against the Machine** is a Retrieval-Augmented Generation engine built from
 scratch in Python for the 42 Madrid AI curriculum. It indexes the vLLM codebase,
